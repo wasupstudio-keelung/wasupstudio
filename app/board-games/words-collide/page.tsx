@@ -3,6 +3,7 @@ import {
   ProductGallery,
   type GalleryImage,
 } from "@/app/_components/ProductGallery";
+import { YouTubeEmbed } from "@/app/_components/YouTubeEmbed";
 import { Container } from "@/app/_components/Container";
 
 // 內容來源：Weebly 編輯器裡從未發布的草稿頁（2026-09-04 擷取，
@@ -129,6 +130,13 @@ export default function WordsCollidePage() {
               </div>
             ))}
           </dl>
+        </div>
+      </div>
+
+      <div className="mx-auto mt-16 max-w-3xl">
+        <h2 className="text-lg font-bold text-ink">遊戲介紹影片</h2>
+        <div className="mt-4">
+          <YouTubeEmbed id="ZbBTFnvyxJg" title="異言不合｜我就說兩句 遊戲介紹影片" />
         </div>
       </div>
     </Container>
