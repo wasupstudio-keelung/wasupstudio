@@ -88,7 +88,7 @@ export const boardGames: BoardGame[] = [
     slug: "sharp-ten",
     title: "十分機靈",
     tagline: "10 選 1 的緊湊問答遊戲",
-    price: 590,
+    price: 650,
     image: "/images/products/sharp-ten.png",
     href: "/board-games/sharp-ten",
   },
